@@ -1,0 +1,342 @@
+@import url('variables.css');
+
+/* Tipografía y reseteo */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at top left, rgba(200, 155, 60, 0.16), transparent 28%),
+        radial-gradient(circle at top right, rgba(108, 31, 51, 0.12), transparent 30%),
+        linear-gradient(180deg, #fffaf5 0%, var(--fondo) 100%);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+body > * {
+    padding-inline: calc(var(--espaciado) * 1.5);
+}
+
+header,
+main,
+footer {
+    max-width: 1160px;
+    margin-inline: auto;
+}
+
+header {
+    padding-block: calc(var(--espaciado) * 2);
+}
+
+.header-contenedor,
+.hero article,
+.hero aside,
+.tarjeta,
+.formulario form,
+.componentes-section,
+.tarjeta-demo {
+    backdrop-filter: blur(8px);
+}
+
+#header-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--espaciado) * 1.25);
+    align-items: flex-start;
+}
+
+.eyebrow {
+    margin: 0;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-primario);
+    font-weight: 700;
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 1.05;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.descripcion {
+    margin: 0.75rem 0 0;
+    color: var(--texto-claro);
+    max-width: 55ch;
+}
+
+.boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: calc(var(--espaciado) * 0.9) calc(var(--espaciado) * 1.4);
+    border: none;
+    border-radius: 999px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.boton.principal {
+    background: var(--color-primario);
+    color: white;
+}
+
+.boton.secundario {
+    background: var(--color-secundario);
+    color: white;
+}
+
+.boton:hover,
+.boton:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: var(--sombra);
+}
+
+.boton:focus-visible,
+input:focus-visible,
+.link-retorno:focus-visible,
+.boton-demo:focus-visible {
+    outline: 3px solid rgba(200, 155, 60, 0.35);
+    outline-offset: 2px;
+}
+
+.hero {
+    display: grid;
+    gap: calc(var(--espaciado) * 2);
+    padding-bottom: calc(var(--espaciado) * 2);
+}
+
+.hero-contenido {
+    display: grid;
+    gap: calc(var(--espaciado) * 1.25);
+}
+
+.hero-meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.hero-meta div {
+    display: grid;
+    gap: 0.25rem;
+    padding: 0.9rem 1rem;
+    background: rgba(255, 250, 245, 0.85);
+    border: 1px solid var(--borde);
+    border-radius: 0.9rem;
+}
+
+.hero-meta strong {
+    color: var(--color-primario);
+    font-size: 1.1rem;
+}
+
+.hero-meta span {
+    color: var(--texto-claro);
+    font-size: 0.92rem;
+}
+
+.hero article,
+.hero aside {
+    background: linear-gradient(180deg, rgba(255, 250, 245, 0.96), rgba(255, 247, 239, 0.96));
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+    padding: calc(var(--espaciado) * 1.5);
+}
+
+.hero aside {
+    overflow: hidden;
+}
+
+.hero h2 {
+    margin-top: 0;
+}
+
+.grid {
+    display: grid;
+    gap: calc(var(--espaciado) * 1.5);
+    padding-bottom: calc(var(--espaciado) * 2);
+}
+
+.grid > header {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.beneficios {
+    display: grid;
+    gap: var(--espaciado);
+}
+
+.tarjeta {
+    background: linear-gradient(180deg, rgba(255, 250, 245, 0.98), rgba(255, 244, 235, 0.98));
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    padding: calc(var(--espaciado) * 1.25);
+    box-shadow: var(--sombra);
+}
+
+.formulario {
+    display: grid;
+    gap: calc(var(--espaciado) * 1.5);
+    padding-bottom: calc(var(--espaciado) * 2);
+}
+
+.formulario form {
+    display: grid;
+    gap: var(--espaciado);
+    background: linear-gradient(180deg, rgba(255, 250, 245, 0.98), rgba(255, 243, 233, 0.98));
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    padding: calc(var(--espaciado) * 1.5);
+    box-shadow: var(--sombra);
+}
+
+label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: calc(var(--espaciado) * 0.9);
+    border: 1px solid var(--borde);
+    border-radius: 0.85rem;
+    outline: none;
+}
+
+input:focus-visible {
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 4px rgba(108, 31, 51, 0.14);
+}
+
+footer {
+    color: var(--texto-claro);
+}
+
+.site-footer {
+    margin-top: calc(var(--espaciado) * 2);
+    padding-block: calc(var(--espaciado) * 2);
+    border-top: 1px solid var(--borde);
+}
+
+.footer-contenedor {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    padding-inline: calc(var(--espaciado) * 1.5);
+    max-width: 1160px;
+    margin-inline: auto;
+}
+
+.footer-contenedor article h3 {
+    margin: 0 0 0.75rem;
+    color: var(--texto);
+    font-size: 1rem;
+}
+
+.footer-contenedor ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.footer-contenedor a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer-contenedor a:hover,
+.footer-contenedor a:focus-visible {
+    color: var(--color-primario);
+}
+
+.footer-texto {
+    margin: 0;
+    max-width: 32ch;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-inline: calc(var(--espaciado) * 1.5);
+    margin-top: 1.5rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+main > section {
+    position: relative;
+}
+
+main > section::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 -0.5rem 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(108, 31, 51, 0.18), transparent);
+}
+
+@media (min-width: 768px) {
+    .header-contenedor {
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: row;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+
+    .beneficios {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .formulario {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+
+    .formulario form {
+        max-width: 100%;
+    }
+}

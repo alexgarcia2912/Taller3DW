@@ -1,0 +1,20 @@
+:root {
+    /* Colores */
+    --color-primario: #6c1f33;
+    --color-secundario: #c89b3c;
+    --texto: #32151f;
+    --texto-claro: #735664;
+    --fondo: #fbf5ef;
+    --superficie: #fffaf5;
+    --borde: #ead9cf;
+    --acento: #8f2e46;
+
+    /* Espaciado */
+    --espaciado: 1rem;
+
+    /* Medidas */
+    --radio: 1rem;
+
+    /* Efectos */
+    --sombra: 0 20px 40px rgba(22, 57, 38, 0.12);
+}

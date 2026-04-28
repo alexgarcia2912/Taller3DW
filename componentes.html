@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componentes - Bodega Cosecha Viva</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+
+    <header>
+        <section class="header-contenedor">
+            <hgroup>
+                <p class="eyebrow">Documentación</p>
+                <h1>Componentes Utilizados</h1>
+                <p class="descripcion">Aquí se muestran los componentes, estilos y propiedades CSS utilizados en la landing page de Bodega Cosecha Viva.</p>
+            </hgroup>
+        </section>
+    </header>
+
+    <main>
+        <section class="componentes-section">
+            <h2>Paleta de Colores (Custom Properties)</h2>
+            <section class="grid-componentes">
+                <article>
+                    <p class="etiqueta-propiedad">Color Primario</p>
+                    <div class="paleta-color" style="background: #6c1f33;">#6c1f33</div>
+                    <p style="font-size: 0.9rem; color: var(--texto-claro); margin-top: 0.5rem;">--color-primario</p>
+                </article>
+                <article>
+                    <p class="etiqueta-propiedad">Color Secundario</p>
+                    <div class="paleta-color" style="background: #c89b3c;">#c89b3c</div>
+                    <p style="font-size: 0.9rem; color: var(--texto-claro); margin-top: 0.5rem;">--color-secundario</p>
+                </article>
+                <article>
+                    <p class="etiqueta-propiedad">Texto</p>
+                    <div class="paleta-color" style="background: #32151f; color: white;">#32151f</div>
+                    <p style="font-size: 0.9rem; color: var(--texto-claro); margin-top: 0.5rem;">--texto</p>
+                </article>
+                <article>
+                    <p class="etiqueta-propiedad">Fondo</p>
+                    <div class="paleta-color" style="background: #fbf5ef; border: 2px solid var(--borde); color: var(--texto);">#fbf5ef</div>
+                    <p style="font-size: 0.9rem; color: var(--texto-claro); margin-top: 0.5rem;">--fondo</p>
+                </article>
+                <article>
+                    <p class="etiqueta-propiedad">Acento</p>
+                    <div class="paleta-color" style="background: #8f2e46;">#8f2e46</div>
+                    <p style="font-size: 0.9rem; color: var(--texto-claro); margin-top: 0.5rem;">--acento</p>
+                </article>
+            </section>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Espaciado y Medidas</h2>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">Espaciado Base:</span> <span class="valor-propiedad">1rem (16px)</span></p>
+                    <p><span class="etiqueta-propiedad">Variable:</span> <span class="valor-propiedad">--espaciado</span></p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Border Radius:</span> <span class="valor-propiedad">1rem (16px)</span></p>
+                    <p><span class="etiqueta-propiedad">Variable:</span> <span class="valor-propiedad">--radio</span></p>
+                </article>
+            </section>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">Padding Inline:</span> <span class="valor-propiedad">1.5rem (24px)</span></p>
+                    <p>Usado en body > * (header, main, footer)</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Sombra:</span> <span class="valor-propiedad">0 20px 40px rgba(...)</span></p>
+                    <p><span class="etiqueta-propiedad">Variable:</span> <span class="valor-propiedad">--sombra</span></p>
+                </article>
+            </section>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Tipografía y Tamaños de Fuente</h2>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">Fuente:</span> <span class="valor-propiedad">system-ui, Georgia</span></p>
+                    <p><span class="etiqueta-propiedad">Line Height:</span> <span class="valor-propiedad">1.6</span></p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">H1:</span> <span class="valor-propiedad">clamp(2rem, 4vw, 3.4rem)</span></p>
+                    <p style="font-size: 0.9rem; color: var(--texto-claro);">Responsivo (32px - 54px)</p>
+                </article>
+            </section>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">H2 / H3:</span> <span class="valor-propiedad">1rem a 1.25rem</span></p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Eyebrow:</span> <span class="valor-propiedad">0.9rem (14.4px)</span></p>
+                    <p>Texto-transform: uppercase, letter-spacing: 0.12em</p>
+                </article>
+            </section>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Botones</h2>
+            <h3>Especificaciones:</h3>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">Padding:</span> <span class="valor-propiedad">0.9rem 1.4rem</span></p>
+                    <p><span class="etiqueta-propiedad">Border Radius:</span> <span class="valor-propiedad">999px</span></p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Transición:</span> <span class="valor-propiedad">0.2s ease</span></p>
+                    <p><span class="etiqueta-propiedad">Hover Effect:</span> <span class="valor-propiedad">translateY(-1px)</span></p>
+                </article>
+            </section>
+            <h3>Demostraciones:</h3>
+            <section class="demo-botones">
+                <button class="boton-demo principal">Botón Primario</button>
+                <button class="boton-demo secundario">Botón Secundario</button>
+            </section>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Inputs y Formularios</h2>
+            <h3>Especificaciones:</h3>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">Padding:</span> <span class="valor-propiedad">0.9rem (14.4px)</span></p>
+                    <p><span class="etiqueta-propiedad">Border:</span> <span class="valor-propiedad">1px solid --borde</span></p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Border Radius:</span> <span class="valor-propiedad">0.85rem</span></p>
+                    <p><span class="etiqueta-propiedad">Focus Shadow:</span> <span class="valor-propiedad">0 0 0 4px rgba(...)</span></p>
+                </article>
+            </section>
+            <h3>Demostración:</h3>
+            <form class="demo-inputs">
+                <fieldset>
+                    <label for="nombre-demo">Nombre completo</label>
+                    <input type="text" id="nombre-demo" placeholder="Ej. María López">
+                </fieldset>
+                <fieldset>
+                    <label for="email-demo">Correo electrónico</label>
+                    <input type="email" id="email-demo" placeholder="Ej. maria@email.com">
+                </fieldset>
+            </form>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Tarjetas (Cards)</h2>
+            <h3>Especificaciones:</h3>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">Padding:</span> <span class="valor-propiedad">1.25rem (20px)</span></p>
+                    <p><span class="etiqueta-propiedad">Border:</span> <span class="valor-propiedad">1px solid --borde</span></p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Border Radius:</span> <span class="valor-propiedad">1rem (16px)</span></p>
+                    <p><span class="etiqueta-propiedad">Background:</span> <span class="valor-propiedad">#ffffff</span></p>
+                </article>
+            </section>
+            <h3>Demostración:</h3>
+            <article class="tarjeta-demo">
+                <h3>Fácil de usar</h3>
+                <p>Guía paso a paso para entender las necesidades de tu reptil en todo momento.</p>
+            </article>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Etiquetas Semánticas Utilizadas</h2>
+            <section class="semanticas-grid">
+                <article>
+                    <p><span class="etiqueta-propiedad">header:</span> Encabezado principal con título y descripción</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">main:</span> Contenido principal de la página</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">section:</span> Secciones temáticas (hero, beneficios, formulario)</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">article:</span> Artículos dentro de beneficios y contenido independiente</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">aside:</span> Contenido lateral como imágenes</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">footer:</span> Pie de página con información de copyright</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">form:</span> Formulario de contacto con inputs y botones</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">label:</span> Etiquetas asociadas a inputs</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">hgroup:</span> Agrupa título y subtítulos relacionados</p>
+                </article>
+            </section>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Responsive Design</h2>
+            <h3>Breakpoints:</h3>
+            <section class="especificacion">
+                <article>
+                    <p><span class="etiqueta-propiedad">Mobile:</span> Por defecto (&lt; 768px)</p>
+                    <p>Layout de 1 columna, Flexbox vertical</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Desktop:</span> <span class="valor-propiedad">@media (min-width: 768px)</span></p>
+                    <p>Grid de 2 columnas en hero y beneficios</p>
+                </article>
+            </section>
+        </section>
+
+        <section class="componentes-section">
+            <h2>Accesibilidad Básica</h2>
+            <section class="semanticas-grid">
+                <article>
+                    <p><span class="etiqueta-propiedad">Alt en imágenes:</span> Descripción de imágenes</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Labels en inputs:</span> Asociadas con for y id</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Aria-label y aria-labelledby:</span> Para accesibilidad de secciones</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Focus visible:</span> Bordes y sombras en inputs y botones</p>
+                </article>
+                <article>
+                    <p><span class="etiqueta-propiedad">Contraste de colores:</span> Cumple WCAG AA</p>
+                </article>
+            </section>
+        </section>
+
+        <section class="retorno">
+            <a href="index.html" class="link-retorno">Volver a la Landing Page</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <section class="footer-contenedor footer-documentacion">
+            <article>
+                <p class="eyebrow">Documentación</p>
+                <p class="footer-texto">Resumen visual de la paleta, tipografía, botones, formularios y tarjetas de la interfaz.</p>
+            </article>
+            <article>
+                <h3>Componentes</h3>
+                <ul>
+                    <li>Paleta de color</li>
+                    <li>Tarjetas</li>
+                    <li>Formulario</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Retorno</h3>
+                <ul>
+                    <li><a href="index.html">Volver a la landing</a></li>
+                </ul>
+            </article>
+        </section>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bodega Cosecha Viva. Documentación de Componentes.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

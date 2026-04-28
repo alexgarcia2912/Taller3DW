@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodega Cosecha Viva</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <section id="header-contenedor">
+            <hgroup>
+                <p class="eyebrow">Selección premium</p>
+                <h1>Bodega Cosecha Viva</h1>
+                <p class="descripcion">Una experiencia de vino pensada para descubrir aromas, maridar mejor y elegir etiquetas con criterio desde la primera cata.</p>
+            </hgroup>
+            <a class="boton principal" href="componentes.html">Ver componentes</a>
+        </section>
+    </header>
+
+    <main>
+        <section class="hero" id="introduccion">
+            <article class="hero-contenido">
+                <h2>Todo para una cata memorable</h2>
+                <p>Incluye guía de degustación, fichas de variedades, sugerencias de maridaje y selección de botellas para regalo o mesa. Diseñado para principiantes y amantes del vino.</p>
+                <div class="hero-meta" aria-label="Datos destacados">
+                    <div>
+                        <strong>12+</strong>
+                        <span>variedades curadas</span>
+                    </div>
+                    <div>
+                        <strong>3</strong>
+                        <span>niveles de maridaje</span>
+                    </div>
+                    <div>
+                        <strong>24 h</strong>
+                        <span>respuesta estimada</span>
+                    </div>
+                </div>
+            </article>
+            <aside aria-label="Imagen del producto">
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=600" alt="Botellas de vino y copa sobre una mesa elegante" />
+            </aside>
+        </section>
+
+        <section class="grid" aria-labelledby="beneficios-title">
+            <header>
+                <h2 id="beneficios-title">Beneficios</h2>
+                <p>La selección simplifica el descubrimiento del vino con recomendaciones claras, perfiles de sabor y propuestas de maridaje para cada ocasión.</p>
+            </header>
+
+            <section class="beneficios">
+                <article class="tarjeta">
+                    <h3>Cata guiada</h3>
+                    <p>Notas simples para identificar color, aroma, cuerpo y final en cada botella.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Maridaje sugerido</h3>
+                    <p>Combinaciones pensadas para quesos, carnes, pastas y aperitivos.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Selección curada</h3>
+                    <p>Botellas elegidas por estilo, ocasión y presupuesto para evitar compras al azar.</p>
+                </article>
+            </section>
+        </section>
+
+        <section class="formulario" id="cotizacion">
+            <header>
+                <h2>Pide tu selección</h2>
+                <p>Completa los datos y te enviaremos una propuesta de vinos personalizada.</p>
+            </header>
+            <form action="componentes.html" method="GET">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. María López" required>
+
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="Ej. maria@email.com" required>
+
+                <button type="submit" class="boton secundario" onclick="event.preventDefault(); window.location.href='componentes.html';">Enviar solicitud</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <section class="footer-contenedor">
+            <article>
+                <p class="eyebrow">Bodega Cosecha Viva</p>
+                <p class="footer-texto">Selecciones de vino pensadas para celebrar, regalar y maridar con intención.</p>
+            </article>
+            <article>
+                <h3>Explora</h3>
+                <ul>
+                    <li><a href="#introduccion">Introducción</a></li>
+                    <li><a href="#beneficios-title">Beneficios</a></li>
+                    <li><a href="#cotizacion">Selección</a></li>
+                </ul>
+            </article>
+            <article>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>hola@cosechaviva.com</li>
+                    <li>Atención: lun a sáb</li>
+                    <li>Respuesta en 24 horas</li>
+                </ul>
+            </article>
+        </section>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bodega Cosecha Viva. Selecciones cuidadas y responsables.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
